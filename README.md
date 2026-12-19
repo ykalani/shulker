@@ -4,6 +4,8 @@ Shulker is a terminal dashboard for exploring disk usage and reviewing cleanup c
 
 It builds on [fix-storage](https://github.com/govijr/fix-storage), with its borderless dashboard and original animated disk meter adapted to terminal cells, plus a Windows backend. Project detection draws from Kondo and Disco. The Windows cache allowlist and protection policy draw from cull and cleaner. sweeprs informed deduplication and tool-managed cleanup. gdu informed user exclusions and Git review context.
 
+Read [How Shulker decides what to clean](https://yash.kalani.name/tech-blog#shulker) for a look at how it finds, measures, and reviews cleanup candidates.
+
 ## Run it
 
 On Windows, download the x64 or ARM64 ZIP from the [latest GitHub release](https://github.com/ykalani/shulker/releases/latest), extract it, and run `shulker.exe --demo` from a terminal. The Windows executable includes its runtime.
